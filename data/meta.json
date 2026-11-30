@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-22T11:33:22.849Z",
+  "updated": "2026-11-30T13:52:01.267Z",
   "source": "gametora.com",
   "manifest": {
-    "supports": "7443b188",
-    "skills": "7500a994",
-    "chars": "a0b8ce3c"
+    "supports": "9823d670",
+    "skills": "c5342054",
+    "chars": "f458678b"
   },
   "counts": {
-    "cards": 568,
-    "skills": 1959,
-    "trainees": 274
+    "cards": 572,
+    "skills": 1976,
+    "trainees": 276
   }
 }
